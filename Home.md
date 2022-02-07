@@ -1,8 +1,11 @@
 Welcome to the Kookbi wiki!
 
+
+
+
+
 oracle db 
 
+Day 21. 
 
-1. 
-2. 
-3. 
+
