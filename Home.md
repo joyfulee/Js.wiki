@@ -10,7 +10,10 @@ Welcome to the Kookbi wiki!
      2) 다중 행 서브쿼리 (Multi Row SubQuery) <br>
      3) 다중 열 서브쿼리 (Multi Column SubQuery) <br>
      4) 인라인 뷰 (Inline View) <br>
-     5) 스칼라 서브쿼리 (Scala SubQuery) <br>
+     5) 스칼라 서브쿼리 (Scala SubQuery) <br><br>
+
+   2. 조인 (Join) <br>
+     1) 내부조인 <br>
  
 
 
