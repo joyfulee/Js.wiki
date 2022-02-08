@@ -3,6 +3,13 @@ Welcome to the Kookbi wiki!
 ☘️Day 20 <p>
 
 ☘️Day 21 <p>
+   1. 내장함수 (Stored Function)
+     1) 문자형 함수
+     2) 숫자형 함수
+     3) 날짜형 함수
+     4) 변환형 함수
+     5) 그룹함수
+     6) null 함수
 
 ☘️Day 22 <p>
    1. 서브쿼리 (SubQuery) 종류 <br>
