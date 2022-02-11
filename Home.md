@@ -21,6 +21,17 @@ Welcome to the Kookbi wiki!
 
    2. 조인 (Join) <br>
      1) 내부조인 <br>
- 
+
+ ☘️Day 23 <p>
+    1. 조인 (Join) <br>
+     1) 내부조인 <br>
+     2) 외부조인 <br>
+
+ ☘️Day 24 ~ <p>
+    1. 영화예약테이블 만들기 
+     1) DB 테이블 생성 및 
+     2) Java class (VO, MVO)
+       
+
 
 
