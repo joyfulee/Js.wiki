@@ -32,6 +32,12 @@ Welcome to the Kookbi wiki!
      1) DB 테이블 생성 및 
      2) Java class (VO, MVO)
        
+ ☘️Day 27
+
+
+ ☘️Day 28 
+     1. HTML 
+
 
 
 
