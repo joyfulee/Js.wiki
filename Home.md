@@ -43,7 +43,7 @@ Welcome to the Kookbi wiki!
 
  ☘️Day 29  
       1. 
-      2. form 속성  
+      2. <form> 태그
 
 
      
