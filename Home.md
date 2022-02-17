@@ -33,11 +33,16 @@ Welcome to the Kookbi wiki!
      2) Java class (VO, MVO)
        
  ☘️Day 27
-
+      1. 데이터베이스 시험
 
  ☘️Day 28 
      1. HTML 
 
 
+ ☘️Day 29
+      1. HTML
+      2. form 전달 (get, 호스트) 
 
+
+     
 
