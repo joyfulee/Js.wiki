@@ -42,8 +42,11 @@ Welcome to the Kookbi wiki!
 
 
  ☘️Day 29  
-      1. 
-      2. <form> 태그
+      1. <br>
+      2. form 태그<br>
+      3. input 태그 <br>
+      4. 
+ 
 
 
      
