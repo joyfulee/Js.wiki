@@ -35,13 +35,15 @@ Welcome to the Kookbi wiki!
  ☘️Day 27
       1. 데이터베이스 시험
 
- ☘️Day 28 
-     1. HTML 
+
+ <HTML Day 28~ >
+ ☘️Day 28  
+     1.  
 
 
- ☘️Day 29
-      1. HTML
-      2. form 전달 (get, 호스트) 
+ ☘️Day 29  
+      1. 
+      2. form 속성  
 
 
      
